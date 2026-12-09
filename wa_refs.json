@@ -1,0 +1,1376 @@
+{
+ "format": "[ref: TC-{svc}-{lang}-{page}]",
+ "base_url": "https://kurtevrustam96-ai.github.io/turkey-treatment-guide",
+ "refs": {
+  "TC-aest-ar-breastaug": {
+   "svc": "aest",
+   "lang": "ar",
+   "page": "breastaug",
+   "files": [
+    "breast-augmentation-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-ar-planner": {
+   "svc": "aest",
+   "lang": "ar",
+   "page": "planner",
+   "files": [
+    "planner-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-ar-rhino": {
+   "svc": "aest",
+   "lang": "ar",
+   "page": "rhino",
+   "files": [
+    "rhinoplasty-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-ar-tummytuck": {
+   "svc": "aest",
+   "lang": "ar",
+   "page": "tummytuck",
+   "files": [
+    "tummy-tuck-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-de-breastaug": {
+   "svc": "aest",
+   "lang": "de",
+   "page": "breastaug",
+   "files": [
+    "breast-augmentation-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-de-planner": {
+   "svc": "aest",
+   "lang": "de",
+   "page": "planner",
+   "files": [
+    "planner-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-de.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-de-rhino": {
+   "svc": "aest",
+   "lang": "de",
+   "page": "rhino",
+   "files": [
+    "rhinoplasty-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-de-tummytuck": {
+   "svc": "aest",
+   "lang": "de",
+   "page": "tummytuck",
+   "files": [
+    "tummy-tuck-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-en-breastaug": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "breastaug",
+   "files": [
+    "breast-augmentation-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-en-planner": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "planner",
+   "files": [
+    "planner-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-en-rhino": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "rhino",
+   "files": [
+    "rhinoplasty-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-en-tummytuck": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "tummytuck",
+   "files": [
+    "tummy-tuck-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-fr-breastaug": {
+   "svc": "aest",
+   "lang": "fr",
+   "page": "breastaug",
+   "files": [
+    "breast-augmentation-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-fr-planner": {
+   "svc": "aest",
+   "lang": "fr",
+   "page": "planner",
+   "files": [
+    "planner-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-fr-rhino": {
+   "svc": "aest",
+   "lang": "fr",
+   "page": "rhino",
+   "files": [
+    "rhinoplasty-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-fr-tummytuck": {
+   "svc": "aest",
+   "lang": "fr",
+   "page": "tummytuck",
+   "files": [
+    "tummy-tuck-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-nl-breastaug": {
+   "svc": "aest",
+   "lang": "nl",
+   "page": "breastaug",
+   "files": [
+    "breast-augmentation-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-nl-planner": {
+   "svc": "aest",
+   "lang": "nl",
+   "page": "planner",
+   "files": [
+    "planner-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-nl-rhino": {
+   "svc": "aest",
+   "lang": "nl",
+   "page": "rhino",
+   "files": [
+    "rhinoplasty-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-nl-tummytuck": {
+   "svc": "aest",
+   "lang": "nl",
+   "page": "tummytuck",
+   "files": [
+    "tummy-tuck-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-ru-breastaug": {
+   "svc": "aest",
+   "lang": "ru",
+   "page": "breastaug",
+   "files": [
+    "breast-augmentation-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-ru-planner": {
+   "svc": "aest",
+   "lang": "ru",
+   "page": "planner",
+   "files": [
+    "planner-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-ru-rhino": {
+   "svc": "aest",
+   "lang": "ru",
+   "page": "rhino",
+   "files": [
+    "rhinoplasty-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-aest-ru-tummytuck": {
+   "svc": "aest",
+   "lang": "ru",
+   "page": "tummytuck",
+   "files": [
+    "tummy-tuck-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ar-allon4": {
+   "svc": "dent",
+   "lang": "ar",
+   "page": "allon4",
+   "files": [
+    "all-on-4-implants-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ar-crowns": {
+   "svc": "dent",
+   "lang": "ar",
+   "page": "crowns",
+   "files": [
+    "zirconia-crowns-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ar-implants": {
+   "svc": "dent",
+   "lang": "ar",
+   "page": "implants",
+   "files": [
+    "dental-implants-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ar-planner": {
+   "svc": "dent",
+   "lang": "ar",
+   "page": "planner",
+   "files": [
+    "planner-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ar-veneers": {
+   "svc": "dent",
+   "lang": "ar",
+   "page": "veneers",
+   "files": [
+    "veneers-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-de-allon4": {
+   "svc": "dent",
+   "lang": "de",
+   "page": "allon4",
+   "files": [
+    "all-on-4-implants-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-de-crowns": {
+   "svc": "dent",
+   "lang": "de",
+   "page": "crowns",
+   "files": [
+    "zirconia-crowns-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-de-implants": {
+   "svc": "dent",
+   "lang": "de",
+   "page": "implants",
+   "files": [
+    "dental-implants-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-de-planner": {
+   "svc": "dent",
+   "lang": "de",
+   "page": "planner",
+   "files": [
+    "planner-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-de.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-de-veneers": {
+   "svc": "dent",
+   "lang": "de",
+   "page": "veneers",
+   "files": [
+    "veneers-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-en-allon4": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "allon4",
+   "files": [
+    "all-on-4-implants-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-en-crowns": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "crowns",
+   "files": [
+    "zirconia-crowns-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-en-implants": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "implants",
+   "files": [
+    "dental-implants-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-en-planner": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "planner",
+   "files": [
+    "planner-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-en-veneers": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "veneers",
+   "files": [
+    "veneers-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-fr-allon4": {
+   "svc": "dent",
+   "lang": "fr",
+   "page": "allon4",
+   "files": [
+    "all-on-4-implants-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-fr-crowns": {
+   "svc": "dent",
+   "lang": "fr",
+   "page": "crowns",
+   "files": [
+    "zirconia-crowns-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-fr-implants": {
+   "svc": "dent",
+   "lang": "fr",
+   "page": "implants",
+   "files": [
+    "dental-implants-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-fr-planner": {
+   "svc": "dent",
+   "lang": "fr",
+   "page": "planner",
+   "files": [
+    "planner-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-fr-veneers": {
+   "svc": "dent",
+   "lang": "fr",
+   "page": "veneers",
+   "files": [
+    "veneers-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-nl-allon4": {
+   "svc": "dent",
+   "lang": "nl",
+   "page": "allon4",
+   "files": [
+    "all-on-4-implants-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-nl-crowns": {
+   "svc": "dent",
+   "lang": "nl",
+   "page": "crowns",
+   "files": [
+    "zirconia-crowns-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-nl-implants": {
+   "svc": "dent",
+   "lang": "nl",
+   "page": "implants",
+   "files": [
+    "dental-implants-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-nl-planner": {
+   "svc": "dent",
+   "lang": "nl",
+   "page": "planner",
+   "files": [
+    "planner-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-nl-veneers": {
+   "svc": "dent",
+   "lang": "nl",
+   "page": "veneers",
+   "files": [
+    "veneers-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ru-allon4": {
+   "svc": "dent",
+   "lang": "ru",
+   "page": "allon4",
+   "files": [
+    "all-on-4-implants-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ru-crowns": {
+   "svc": "dent",
+   "lang": "ru",
+   "page": "crowns",
+   "files": [
+    "zirconia-crowns-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ru-implants": {
+   "svc": "dent",
+   "lang": "ru",
+   "page": "implants",
+   "files": [
+    "dental-implants-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ru-planner": {
+   "svc": "dent",
+   "lang": "ru",
+   "page": "planner",
+   "files": [
+    "planner-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-ru-veneers": {
+   "svc": "dent",
+   "lang": "ru",
+   "page": "veneers",
+   "files": [
+    "veneers-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-ar-lasereye": {
+   "svc": "eye",
+   "lang": "ar",
+   "page": "lasereye",
+   "files": [
+    "laser-eye-surgery-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-ar-planner": {
+   "svc": "eye",
+   "lang": "ar",
+   "page": "planner",
+   "files": [
+    "planner-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-de-lasereye": {
+   "svc": "eye",
+   "lang": "de",
+   "page": "lasereye",
+   "files": [
+    "laser-eye-surgery-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-de-planner": {
+   "svc": "eye",
+   "lang": "de",
+   "page": "planner",
+   "files": [
+    "planner-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-de.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-en-lasereye": {
+   "svc": "eye",
+   "lang": "en",
+   "page": "lasereye",
+   "files": [
+    "laser-eye-surgery-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-en-planner": {
+   "svc": "eye",
+   "lang": "en",
+   "page": "planner",
+   "files": [
+    "planner-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-fr-lasereye": {
+   "svc": "eye",
+   "lang": "fr",
+   "page": "lasereye",
+   "files": [
+    "laser-eye-surgery-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-fr-planner": {
+   "svc": "eye",
+   "lang": "fr",
+   "page": "planner",
+   "files": [
+    "planner-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-nl-lasereye": {
+   "svc": "eye",
+   "lang": "nl",
+   "page": "lasereye",
+   "files": [
+    "laser-eye-surgery-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-nl-planner": {
+   "svc": "eye",
+   "lang": "nl",
+   "page": "planner",
+   "files": [
+    "planner-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-ru-lasereye": {
+   "svc": "eye",
+   "lang": "ru",
+   "page": "lasereye",
+   "files": [
+    "laser-eye-surgery-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-ru-planner": {
+   "svc": "eye",
+   "lang": "ru",
+   "page": "planner",
+   "files": [
+    "planner-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ar-checklist": {
+   "svc": "gen",
+   "lang": "ar",
+   "page": "checklist",
+   "files": [
+    "checklist-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ar-contact": {
+   "svc": "gen",
+   "lang": "ar",
+   "page": "contact",
+   "files": [
+    "index-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ar-header": {
+   "svc": "gen",
+   "lang": "ar",
+   "page": "header",
+   "files": [
+    "index-ar.html",
+    "dental-implants-turkey-ar.html",
+    "all-on-4-implants-turkey-ar.html",
+    "zirconia-crowns-turkey-ar.html",
+    "veneers-turkey-ar.html",
+    "hair-transplant-turkey-ar.html",
+    "tummy-tuck-turkey-ar.html",
+    "breast-augmentation-turkey-ar.html",
+    "rhinoplasty-turkey-ar.html",
+    "laser-eye-surgery-turkey-ar.html",
+    "planner-ar.html",
+    "checklist-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ar.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ar-home": {
+   "svc": "gen",
+   "lang": "ar",
+   "page": "home",
+   "files": [
+    "index-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-de-checklist": {
+   "svc": "gen",
+   "lang": "de",
+   "page": "checklist",
+   "files": [
+    "checklist-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-de.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-de-contact": {
+   "svc": "gen",
+   "lang": "de",
+   "page": "contact",
+   "files": [
+    "index-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-de.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-de-header": {
+   "svc": "gen",
+   "lang": "de",
+   "page": "header",
+   "files": [
+    "index-de.html",
+    "dental-implants-turkey-de.html",
+    "all-on-4-implants-turkey-de.html",
+    "zirconia-crowns-turkey-de.html",
+    "veneers-turkey-de.html",
+    "hair-transplant-turkey-de.html",
+    "tummy-tuck-turkey-de.html",
+    "breast-augmentation-turkey-de.html",
+    "rhinoplasty-turkey-de.html",
+    "laser-eye-surgery-turkey-de.html",
+    "planner-de.html",
+    "checklist-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-de.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-de-home": {
+   "svc": "gen",
+   "lang": "de",
+   "page": "home",
+   "files": [
+    "index-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-de.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-en-checklist": {
+   "svc": "gen",
+   "lang": "en",
+   "page": "checklist",
+   "files": [
+    "checklist-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-en.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-en-contact": {
+   "svc": "gen",
+   "lang": "en",
+   "page": "contact",
+   "files": [
+    "index.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/"
+   ],
+   "label": ""
+  },
+  "TC-gen-en-header": {
+   "svc": "gen",
+   "lang": "en",
+   "page": "header",
+   "files": [
+    "index.html",
+    "dental-implants-turkey-en.html",
+    "all-on-4-implants-turkey-en.html",
+    "zirconia-crowns-turkey-en.html",
+    "veneers-turkey-en.html",
+    "hair-transplant-turkey-en.html",
+    "tummy-tuck-turkey-en.html",
+    "breast-augmentation-turkey-en.html",
+    "rhinoplasty-turkey-en.html",
+    "laser-eye-surgery-turkey-en.html",
+    "planner-en.html",
+    "checklist-en.html",
+    "privacy.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/privacy.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-en-home": {
+   "svc": "gen",
+   "lang": "en",
+   "page": "home",
+   "files": [
+    "index.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/"
+   ],
+   "label": ""
+  },
+  "TC-gen-en-privacy": {
+   "svc": "gen",
+   "lang": "en",
+   "page": "privacy",
+   "files": [
+    "privacy.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/privacy.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-fr-checklist": {
+   "svc": "gen",
+   "lang": "fr",
+   "page": "checklist",
+   "files": [
+    "checklist-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-fr-contact": {
+   "svc": "gen",
+   "lang": "fr",
+   "page": "contact",
+   "files": [
+    "index-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-fr-header": {
+   "svc": "gen",
+   "lang": "fr",
+   "page": "header",
+   "files": [
+    "index-fr.html",
+    "dental-implants-turkey-fr.html",
+    "all-on-4-implants-turkey-fr.html",
+    "zirconia-crowns-turkey-fr.html",
+    "veneers-turkey-fr.html",
+    "hair-transplant-turkey-fr.html",
+    "tummy-tuck-turkey-fr.html",
+    "breast-augmentation-turkey-fr.html",
+    "rhinoplasty-turkey-fr.html",
+    "laser-eye-surgery-turkey-fr.html",
+    "planner-fr.html",
+    "checklist-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-fr.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-fr-home": {
+   "svc": "gen",
+   "lang": "fr",
+   "page": "home",
+   "files": [
+    "index-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-nl-checklist": {
+   "svc": "gen",
+   "lang": "nl",
+   "page": "checklist",
+   "files": [
+    "checklist-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-nl-contact": {
+   "svc": "gen",
+   "lang": "nl",
+   "page": "contact",
+   "files": [
+    "index-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-nl-header": {
+   "svc": "gen",
+   "lang": "nl",
+   "page": "header",
+   "files": [
+    "index-nl.html",
+    "dental-implants-turkey-nl.html",
+    "all-on-4-implants-turkey-nl.html",
+    "zirconia-crowns-turkey-nl.html",
+    "veneers-turkey-nl.html",
+    "hair-transplant-turkey-nl.html",
+    "tummy-tuck-turkey-nl.html",
+    "breast-augmentation-turkey-nl.html",
+    "rhinoplasty-turkey-nl.html",
+    "laser-eye-surgery-turkey-nl.html",
+    "planner-nl.html",
+    "checklist-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-nl.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-nl-home": {
+   "svc": "gen",
+   "lang": "nl",
+   "page": "home",
+   "files": [
+    "index-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ru-checklist": {
+   "svc": "gen",
+   "lang": "ru",
+   "page": "checklist",
+   "files": [
+    "checklist-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ru-contact": {
+   "svc": "gen",
+   "lang": "ru",
+   "page": "contact",
+   "files": [
+    "index-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ru-header": {
+   "svc": "gen",
+   "lang": "ru",
+   "page": "header",
+   "files": [
+    "index-ru.html",
+    "dental-implants-turkey-ru.html",
+    "all-on-4-implants-turkey-ru.html",
+    "zirconia-crowns-turkey-ru.html",
+    "veneers-turkey-ru.html",
+    "hair-transplant-turkey-ru.html",
+    "tummy-tuck-turkey-ru.html",
+    "breast-augmentation-turkey-ru.html",
+    "rhinoplasty-turkey-ru.html",
+    "laser-eye-surgery-turkey-ru.html",
+    "planner-ru.html",
+    "checklist-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/dental-implants-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/all-on-4-implants-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/zirconia-crowns-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/veneers-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/tummy-tuck-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/breast-augmentation-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/rhinoplasty-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ru.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-gen-ru-home": {
+   "svc": "gen",
+   "lang": "ru",
+   "page": "home",
+   "files": [
+    "index-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/index-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-ar-hairtx": {
+   "svc": "hair",
+   "lang": "ar",
+   "page": "hairtx",
+   "files": [
+    "hair-transplant-turkey-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-ar-planner": {
+   "svc": "hair",
+   "lang": "ar",
+   "page": "planner",
+   "files": [
+    "planner-ar.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ar.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-de-hairtx": {
+   "svc": "hair",
+   "lang": "de",
+   "page": "hairtx",
+   "files": [
+    "hair-transplant-turkey-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-de.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-de-planner": {
+   "svc": "hair",
+   "lang": "de",
+   "page": "planner",
+   "files": [
+    "planner-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-de.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-hairtx": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "hairtx",
+   "files": [
+    "hair-transplant-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-planner": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "planner",
+   "files": [
+    "planner-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-fr-hairtx": {
+   "svc": "hair",
+   "lang": "fr",
+   "page": "hairtx",
+   "files": [
+    "hair-transplant-turkey-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-fr-planner": {
+   "svc": "hair",
+   "lang": "fr",
+   "page": "planner",
+   "files": [
+    "planner-fr.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-fr.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-nl-hairtx": {
+   "svc": "hair",
+   "lang": "nl",
+   "page": "hairtx",
+   "files": [
+    "hair-transplant-turkey-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-nl-planner": {
+   "svc": "hair",
+   "lang": "nl",
+   "page": "planner",
+   "files": [
+    "planner-nl.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-nl.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-ru-hairtx": {
+   "svc": "hair",
+   "lang": "ru",
+   "page": "hairtx",
+   "files": [
+    "hair-transplant-turkey-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/hair-transplant-turkey-ru.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-ru-planner": {
+   "svc": "hair",
+   "lang": "ru",
+   "page": "planner",
+   "files": [
+    "planner-ru.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-ru.html"
+   ],
+   "label": ""
+  }
+ }
+}
