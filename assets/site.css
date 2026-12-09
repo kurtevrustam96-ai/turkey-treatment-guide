@@ -54,7 +54,9 @@ code{font-size:.88em;background:var(--paper-2);padding:1px 4px;border-radius:4px
 /* header */
 header.site{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:20px;min-height:68px}
-.mark{font-family:var(--brand);font-weight:600;font-size:1.3rem;color:var(--ink);text-decoration:none;letter-spacing:-.01em;margin:0}
+.mark{display:inline-flex;align-items:baseline;direction:ltr;unicode-bidi:isolate;font-family:var(--brand);font-size:1.42rem;line-height:1;color:var(--ink);text-decoration:none;letter-spacing:-.028em;margin:0}
+.mk-a{font-weight:600}.mk-b{font-weight:500;color:var(--wa)}
+.mark::after{content:"";width:.2em;height:.2em;border-radius:50%;background:var(--accent);margin-inline-start:.08em}
 .mark:hover{color:var(--ink)}
 .nav{margin-inline-start:auto}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px 16px;white-space:nowrap}
@@ -89,17 +91,21 @@ header.site{position:sticky;top:0;z-index:40;background:var(--paper);border-bott
 @media (max-width:520px){.hx .btn-wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hx .btn-sm{padding:8px 8px}}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:end;padding-block:clamp(36px,7vw,88px) 36px}
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(32px,5.5vw,76px) clamp(28px,3.4vw,44px)}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font:600 .78rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--wa)}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor;flex:none}
+[lang=ar] .eyebrow{letter-spacing:0;font-size:.9rem}
 .hero h1{font-size:clamp(2.3rem,5.2vw,4.1rem);font-weight:500;letter-spacing:-.02em;max-width:14ch}
 [lang=ar] .hero h1{font-weight:600;letter-spacing:0;max-width:16ch}
 .lede{font-size:clamp(1.08rem,1.6vw,1.28rem);color:var(--ink-2);max-width:40ch;margin-top:20px}
-.ledger{border-top:2px solid var(--ink);padding-top:16px}
+.ledger{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--deep);border-radius:var(--r2);padding:20px 24px 8px;box-shadow:0 28px 56px -36px rgba(20,52,58,.35)}
 .ledger h2{font-family:var(--sans);font-size:.95rem;font-weight:600;color:var(--ink-2);margin-bottom:8px}
 .ledger ol{list-style:none;margin:0;padding:0;counter-reset:l}
 .ledger li{counter-increment:l;display:grid;grid-template-columns:30px minmax(0,1fr);padding:8px 0;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.5}
 .ledger li::before{content:counter(l);font-family:var(--serif);color:var(--accent);font-weight:600}
-.ledger li:last-child{font-weight:600}
-.pano{margin:0 auto;padding-inline:var(--gut)}
+.ledger li:last-child{font-weight:600;color:var(--deep);border-bottom:0}
+.pano{margin:0 auto;padding-inline:var(--gut);position:relative}
+.pano .ph-cap{position:absolute;bottom:14px;inset-inline-start:calc(var(--gut) + 14px);margin:0}
 .pano img{width:100%;aspect-ratio:2.83;object-fit:cover;border-radius:var(--r2);background:var(--paper-2)}
 @media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);align-items:start}.pano img{aspect-ratio:16/9}}
 
@@ -111,15 +117,25 @@ header.site{position:sticky;top:0;z-index:40;background:var(--paper);border-bott
 .sh p{color:var(--ink-2);margin-top:12px;font-size:1.05rem}
 .note{font-size:.95rem;color:var(--ink-2);border:1px solid var(--line-2);border-radius:var(--r1);padding:12px 16px;margin-top:20px}
 
-.svcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-.svc h3{font-size:1.35rem;margin:16px 0 8px}
-.svc h3 a{color:var(--ink);text-decoration:none}
-.svc h3 a:hover{color:var(--accent)}
+.svcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.svc{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden}
+.svc-img{position:relative;overflow:hidden;background:var(--paper-2)}
+.svc-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ph-tag,.ph-cap{position:absolute;inset-inline-start:10px;bottom:10px;font:500 .72rem/1.2 var(--sans);letter-spacing:.01em;color:#fff;background:rgba(20,52,58,.55);padding:4px 9px;border-radius:999px;pointer-events:none}
+.svc-b{display:flex;flex-direction:column;flex:1;padding:18px 20px 14px}
+.svc h3{font-size:1.32rem;margin:0 0 8px}
+.svc-a{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--ink);text-decoration:none}
+.svc-a::after{content:"";position:absolute;inset:0;z-index:1;border-radius:var(--r2)}
+.svc-a:hover{color:var(--ink)}
+.svc-a:focus-visible{outline:none}
+.svc-a:focus-visible::after{outline:3px solid var(--focus);outline-offset:-3px}
+.arr{width:20px;height:20px;flex:none;color:var(--wa)}
+[dir=rtl] .arr{transform:scaleX(-1)}
 .svc p{color:var(--ink-2);font-size:.97rem}
-.svc-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r2);background:var(--paper-2)}
-.svc-l{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.svc-l{position:relative;z-index:2;list-style:none;margin:auto 0 0;padding:0;border-top:1px solid var(--line)}
+.svc-l li:last-child a{border-bottom:0}
 .svc-l a{display:block;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500;font-size:.97rem}
-.svc-l a:hover{color:var(--accent)}
+.svc-l a:hover{color:var(--wa)}
 @media (max-width:1100px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.svcs{grid-template-columns:minmax(0,1fr)}}
 
@@ -162,10 +178,10 @@ figcaption{font-size:.86rem;color:var(--ink-2);margin-top:8px}
 
 .tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .tool{display:block;padding:28px;border:1px solid var(--line);border-radius:var(--r2);background:var(--card);text-decoration:none;color:var(--ink)}
-.tool:hover{border-color:var(--ink);color:var(--ink)}
+.tool:hover{border-color:var(--line-2);color:var(--ink);box-shadow:0 22px 40px -26px rgba(20,52,58,.35)}
 .tool h3{font-size:1.4rem;margin-bottom:8px}
 .tool p{color:var(--ink-2)}
-.go{font-weight:600;color:var(--deep-2);border-bottom:1.5px solid var(--accent)}
+.go{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--wa)}
 @media (max-width:700px){.tools{grid-template-columns:minmax(0,1fr)}}
 
 .gidx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
@@ -312,7 +328,16 @@ select{font:500 1.05rem var(--sans);width:100%;min-height:50px;padding:8px 16px;
 .prose li{margin:8px 0}
 
 @media (prefers-reduced-motion:no-preference){
-  .btn,.nav a,.tool,.rel a,.chips a{transition:background-color .15s ease,border-color .15s ease,color .15s ease}
+  html{scroll-behavior:smooth}
+  .btn,.nav a,.rel a,.chips a,.svc-l a,.gi li>a,.toc a,.langs summary{transition:background-color .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease,transform .2s ease}
+  .svc,.tool{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
+  .svc-img img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .arr{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+  .svc:hover,.tool:hover{transform:translateY(-4px)}
+  .svc:hover .svc-img img{transform:scale(1.04)}
+  .svc:hover .svc-a .arr,.tool:hover .arr{transform:translateX(4px)}
+  [dir=rtl] .svc:hover .svc-a .arr,[dir=rtl] .tool:hover .arr{transform:scaleX(-1) translateX(4px)}
+  .btn-wa:hover{transform:translateY(-1px);box-shadow:0 10px 22px -12px rgba(18,107,69,.6)}
   .pbar i{transition:transform .3s ease}
   summary::after{transition:transform .2s ease}
 }
@@ -325,3 +350,7 @@ select{font:500 1.05rem var(--sans);width:100%;min-height:50px;padding:8px 16px;
 .svcs~*,#how,#clinics,#trust,#tools,#guides,#faq,#contact,.art-b>section:nth-of-type(n+3),.art-b>nav,.ckg:nth-of-type(n+3){content-visibility:auto;contain-intrinsic-size:auto 700px}
 /* Hallmark · dismissed 49 · WhatsApp labels are allowed to wrap on 390px instead of overflowing; dismissed F4 · the second hero action is outlined (.btn-q), not filled */
 .js .pcard{display:none}.js .pcard.on{display:block}
+.svc:hover{border-color:var(--line-2);box-shadow:0 26px 44px -28px rgba(20,52,58,.4)}
+footer.site .mk-b{color:#9fd3b6}
+.art-img figcaption{font-size:.8rem}
+@media (max-width:620px){.svc-b{padding:16px 18px 12px}}
