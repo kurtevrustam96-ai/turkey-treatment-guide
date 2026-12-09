@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kurtevrustam96-ai.github.io/turkey-treatment-guide/sitemap.xml
