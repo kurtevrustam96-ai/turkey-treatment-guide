@@ -122,6 +122,18 @@
    ],
    "label": ""
   },
+  "TC-aest-en-qa": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "qa",
+   "files": [
+    "q-facelift-cost-in-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-en.html"
+   ],
+   "label": ""
+  },
   "TC-aest-en-rhino": {
    "svc": "aest",
    "lang": "en",
@@ -975,7 +987,11 @@
     "laser-eye-surgery-turkey-en.html",
     "planner-en.html",
     "checklist-en.html",
-    "privacy.html"
+    "privacy.html",
+    "q-facelift-cost-in-turkey-en.html",
+    "q-fly-after-hair-transplant-en.html",
+    "q-hair-transplant-cost-turkey-explained-en.html",
+    "answers-en.html"
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/",
@@ -990,7 +1006,11 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/laser-eye-surgery-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-en.html",
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/privacy.html"
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/privacy.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-explained-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/answers-en.html"
    ],
    "label": ""
   },
@@ -1297,6 +1317,20 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-qa": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "qa",
+   "files": [
+    "q-fly-after-hair-transplant-en.html",
+    "q-hair-transplant-cost-turkey-explained-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-explained-en.html"
    ],
    "label": ""
   },
