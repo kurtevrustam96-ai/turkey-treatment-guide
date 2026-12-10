@@ -122,6 +122,18 @@
    ],
    "label": ""
   },
+  "TC-aest-en-q814bd0da": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "q814bd0da",
+   "files": [
+    "q-traveling-alone-for-surgery-in-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-traveling-alone-for-surgery-in-turkey-en.html"
+   ],
+   "label": ""
+  },
   "TC-aest-en-qb12ca83b": {
    "svc": "aest",
    "lang": "en",
@@ -1060,7 +1072,9 @@
     "q-hair-transplant-cost-turkey-explained-en.html",
     "q-how-long-do-veneers-last-en.html",
     "q-is-it-safe-to-get-surgery-in-turkey-en.html",
+    "q-traveling-alone-for-surgery-in-turkey-en.html",
     "q-turkey-teeth-treatment-info-en.html",
+    "q-why-turkey-is-popular-for-hair-transplant-en.html",
     "answers-en.html"
    ],
    "urls": [
@@ -1083,7 +1097,9 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-explained-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-long-do-veneers-last-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-it-safe-to-get-surgery-in-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-traveling-alone-for-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-teeth-treatment-info-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-turkey-is-popular-for-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/answers-en.html"
    ],
    "label": ""
@@ -1403,6 +1419,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-qdabeb336": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "qdabeb336",
+   "files": [
+    "q-why-turkey-is-popular-for-hair-transplant-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-turkey-is-popular-for-hair-transplant-en.html"
    ],
    "label": ""
   },
