@@ -158,6 +158,18 @@
    ],
    "label": ""
   },
+  "TC-aest-en-qf3976e0e": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "qf3976e0e",
+   "files": [
+    "q-facelift-cost-in-turkey-comparison-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-comparison-en.html"
+   ],
+   "label": ""
+  },
   "TC-aest-en-rhino": {
    "svc": "aest",
    "lang": "en",
@@ -527,18 +539,6 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-full-mouth-veneers-turkey-en.html"
-   ],
-   "label": ""
-  },
-  "TC-dent-en-qc6c68e60": {
-   "svc": "dent",
-   "lang": "en",
-   "page": "qc6c68e60",
-   "files": [
-    "q-how-long-do-veneers-last-en.html"
-   ],
-   "urls": [
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-long-do-veneers-last-en.html"
    ],
    "label": ""
   },
@@ -1066,11 +1066,11 @@
     "planner-en.html",
     "checklist-en.html",
     "privacy.html",
+    "q-facelift-cost-in-turkey-comparison-en.html",
     "q-facelift-cost-in-turkey-en.html",
     "q-fly-after-hair-transplant-en.html",
     "q-full-mouth-veneers-turkey-en.html",
-    "q-hair-transplant-cost-turkey-explained-en.html",
-    "q-how-long-do-veneers-last-en.html",
+    "q-hair-transplant-turkey-before-and-after-en.html",
     "q-is-it-safe-to-get-surgery-in-turkey-en.html",
     "q-traveling-alone-for-surgery-in-turkey-en.html",
     "q-turkey-teeth-treatment-info-en.html",
@@ -1091,11 +1091,11 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/privacy.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-comparison-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-full-mouth-veneers-turkey-en.html",
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-explained-en.html",
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-long-do-veneers-last-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-it-safe-to-get-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-traveling-alone-for-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-teeth-treatment-info-en.html",
@@ -1422,6 +1422,18 @@
    ],
    "label": ""
   },
+  "TC-hair-en-q6f0d6669": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "q6f0d6669",
+   "files": [
+    "q-hair-transplant-turkey-before-and-after-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html"
+   ],
+   "label": ""
+  },
   "TC-hair-en-qdabeb336": {
    "svc": "hair",
    "lang": "en",
@@ -1431,18 +1443,6 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-turkey-is-popular-for-hair-transplant-en.html"
-   ],
-   "label": ""
-  },
-  "TC-hair-en-qf2b85671": {
-   "svc": "hair",
-   "lang": "en",
-   "page": "qf2b85671",
-   "files": [
-    "q-hair-transplant-cost-turkey-explained-en.html"
-   ],
-   "urls": [
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-explained-en.html"
    ],
    "label": ""
   },
