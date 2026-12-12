@@ -134,6 +134,18 @@
    ],
    "label": ""
   },
+  "TC-aest-en-q908671de": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "q908671de",
+   "files": [
+    "q-facelift-in-turkey-medical-tourism-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-in-turkey-medical-tourism-en.html"
+   ],
+   "label": ""
+  },
   "TC-aest-en-qb12ca83b": {
    "svc": "aest",
    "lang": "en",
@@ -990,6 +1002,7 @@
     "planner-de.html",
     "checklist-de.html",
     "q-haartransplantation-kosten-tuerkei-de.html",
+    "q-haartransplantation-tuerkei-kosten-faktoren-de.html",
     "q-kosten-fuer-zahnimplantate-in-der-tuerkei-de.html",
     "answers-de.html"
    ],
@@ -1007,6 +1020,7 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-de.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-de.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-haartransplantation-kosten-tuerkei-de.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-haartransplantation-tuerkei-kosten-faktoren-de.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-kosten-fuer-zahnimplantate-in-der-tuerkei-de.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/answers-de.html"
    ],
@@ -1068,6 +1082,7 @@
     "privacy.html",
     "q-facelift-cost-in-turkey-comparison-en.html",
     "q-facelift-cost-in-turkey-en.html",
+    "q-facelift-in-turkey-medical-tourism-en.html",
     "q-fly-after-hair-transplant-en.html",
     "q-full-mouth-veneers-turkey-en.html",
     "q-hair-transplant-turkey-before-and-after-en.html",
@@ -1093,6 +1108,7 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/privacy.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-comparison-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-in-turkey-medical-tourism-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-full-mouth-veneers-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html",
@@ -1383,6 +1399,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-de.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-de-q3ae95fea": {
+   "svc": "hair",
+   "lang": "de",
+   "page": "q3ae95fea",
+   "files": [
+    "q-haartransplantation-tuerkei-kosten-faktoren-de.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-haartransplantation-tuerkei-kosten-faktoren-de.html"
    ],
    "label": ""
   },
