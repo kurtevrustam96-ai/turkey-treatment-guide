@@ -158,18 +158,6 @@
    ],
    "label": ""
   },
-  "TC-aest-en-qb12ca83b": {
-   "svc": "aest",
-   "lang": "en",
-   "page": "qb12ca83b",
-   "files": [
-    "q-is-it-safe-to-get-surgery-in-turkey-en.html"
-   ],
-   "urls": [
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-it-safe-to-get-surgery-in-turkey-en.html"
-   ],
-   "label": ""
-  },
   "TC-aest-en-qc3c248c3": {
    "svc": "aest",
    "lang": "en",
@@ -830,6 +818,18 @@
    ],
    "label": ""
   },
+  "TC-eye-en-q33e029b0": {
+   "svc": "eye",
+   "lang": "en",
+   "page": "q33e029b0",
+   "files": [
+    "q-how-much-is-lasik-in-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-is-lasik-in-turkey-en.html"
+   ],
+   "label": ""
+  },
   "TC-eye-en-qe645e5bb": {
    "svc": "eye",
    "lang": "en",
@@ -1110,8 +1110,9 @@
     "q-facelift-turkey-before-and-after-en.html",
     "q-fly-after-hair-transplant-en.html",
     "q-full-mouth-veneers-turkey-en.html",
+    "q-hair-transplant-cost-turkey-without-travel-en.html",
     "q-hair-transplant-turkey-before-and-after-en.html",
-    "q-is-it-safe-to-get-surgery-in-turkey-en.html",
+    "q-how-much-is-lasik-in-turkey-en.html",
     "q-lasik-cost-in-turkey-en.html",
     "q-traveling-alone-for-surgery-in-turkey-en.html",
     "q-turkey-teeth-treatment-info-en.html",
@@ -1138,8 +1139,9 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-turkey-before-and-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-full-mouth-veneers-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-without-travel-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html",
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-it-safe-to-get-surgery-in-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-is-lasik-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-traveling-alone-for-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-teeth-treatment-info-en.html",
@@ -1487,6 +1489,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-qd19c4f05": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "qd19c4f05",
+   "files": [
+    "q-hair-transplant-cost-turkey-without-travel-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-without-travel-en.html"
    ],
    "label": ""
   },
