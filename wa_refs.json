@@ -134,6 +134,18 @@
    ],
    "label": ""
   },
+  "TC-aest-en-q187b1a66": {
+   "svc": "aest",
+   "lang": "en",
+   "page": "q187b1a66",
+   "files": [
+    "q-blepharoplasty-before-or-with-facelift-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-blepharoplasty-before-or-with-facelift-en.html"
+   ],
+   "label": ""
+  },
   "TC-aest-en-q27e8fbd6": {
    "svc": "aest",
    "lang": "en",
@@ -191,18 +203,6 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-bird-vs-turkey-country-en.html"
-   ],
-   "label": ""
-  },
-  "TC-aest-en-q814bd0da": {
-   "svc": "aest",
-   "lang": "en",
-   "page": "q814bd0da",
-   "files": [
-    "q-traveling-alone-for-surgery-in-turkey-en.html"
-   ],
-   "urls": [
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-traveling-alone-for-surgery-in-turkey-en.html"
    ],
    "label": ""
   },
@@ -902,6 +902,18 @@
    ],
    "label": ""
   },
+  "TC-eye-en-q8b5770f1": {
+   "svc": "eye",
+   "lang": "en",
+   "page": "q8b5770f1",
+   "files": [
+    "q-lasik-cost-per-eye-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-per-eye-turkey-en.html"
+   ],
+   "label": ""
+  },
   "TC-eye-en-qe645e5bb": {
    "svc": "eye",
    "lang": "en",
@@ -1174,6 +1186,7 @@
     "planner-en.html",
     "checklist-en.html",
     "privacy.html",
+    "q-blepharoplasty-before-or-with-facelift-en.html",
     "q-breast-removal-surgery-turkey-en.html",
     "q-breast-surgery-in-turkey-planning-en.html",
     "q-breast-surgery-turkey-vs-combined-procedures-en.html",
@@ -1189,9 +1202,9 @@
     "q-how-much-is-lasik-in-turkey-en.html",
     "q-is-prp-necessary-after-hair-transplant-en.html",
     "q-lasik-cost-in-turkey-en.html",
+    "q-lasik-cost-per-eye-turkey-en.html",
     "q-prepare-for-breast-surgery-in-turkey-en.html",
     "q-right-age-for-hair-transplant-en.html",
-    "q-traveling-alone-for-surgery-in-turkey-en.html",
     "q-turkey-bird-vs-turkey-country-en.html",
     "q-turkey-breast-surgery-question-explained-en.html",
     "q-turkey-breast-vs-chicken-breast-surgery-en.html",
@@ -1213,6 +1226,7 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/checklist-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/privacy.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-blepharoplasty-before-or-with-facelift-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-breast-removal-surgery-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-breast-surgery-in-turkey-planning-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-breast-surgery-turkey-vs-combined-procedures-en.html",
@@ -1228,9 +1242,9 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-is-lasik-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-prp-necessary-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-in-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-per-eye-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-prepare-for-breast-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-right-age-for-hair-transplant-en.html",
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-traveling-alone-for-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-bird-vs-turkey-country-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-breast-surgery-question-explained-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-breast-vs-chicken-breast-surgery-en.html",
