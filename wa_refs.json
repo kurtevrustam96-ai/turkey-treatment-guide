@@ -626,6 +626,18 @@
    ],
    "label": ""
   },
+  "TC-dent-en-q94045eb7": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "q94045eb7",
+   "files": [
+    "q-how-much-are-veneers-in-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-are-veneers-in-turkey-en.html"
+   ],
+   "label": ""
+  },
   "TC-dent-en-q9b2508fa": {
    "svc": "dent",
    "lang": "en",
@@ -1226,10 +1238,12 @@
     "q-hair-transplant-turkey-before-and-after-en.html",
     "q-hair-transplant-turkey-cost-without-travel-en.html",
     "q-hair-transplant-usa-vs-turkey-en.html",
+    "q-how-much-are-veneers-in-turkey-en.html",
     "q-how-much-is-lasik-in-turkey-en.html",
     "q-is-prp-necessary-after-hair-transplant-en.html",
     "q-lasik-cost-in-turkey-en.html",
     "q-lasik-cost-per-eye-turkey-en.html",
+    "q-male-hair-transplant-turkey-before-after-en.html",
     "q-prepare-for-breast-surgery-in-turkey-en.html",
     "q-right-age-for-hair-transplant-en.html",
     "q-turkey-bird-vs-turkey-country-en.html",
@@ -1270,10 +1284,12 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-cost-without-travel-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-usa-vs-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-are-veneers-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-is-lasik-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-prp-necessary-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-per-eye-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-male-hair-transplant-turkey-before-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-prepare-for-breast-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-right-age-for-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-bird-vs-turkey-country-en.html",
@@ -1613,6 +1629,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/planner-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-q01c153a2": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "q01c153a2",
+   "files": [
+    "q-male-hair-transplant-turkey-before-after-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-male-hair-transplant-turkey-before-after-en.html"
    ],
    "label": ""
   },
