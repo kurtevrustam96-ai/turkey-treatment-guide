@@ -662,6 +662,18 @@
    ],
    "label": ""
   },
+  "TC-dent-en-qf8a8f0b9": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "qf8a8f0b9",
+   "files": [
+    "q-how-long-do-turkey-teeth-last-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-long-do-turkey-teeth-last-en.html"
+   ],
+   "label": ""
+  },
   "TC-dent-en-veneers": {
    "svc": "dent",
    "lang": "en",
@@ -1235,9 +1247,11 @@
     "q-fly-after-hair-transplant-en.html",
     "q-full-mouth-veneers-turkey-en.html",
     "q-hair-transplant-cost-turkey-without-travel-en.html",
+    "q-hair-transplant-tijuana-vs-turkey-en.html",
     "q-hair-transplant-turkey-before-and-after-en.html",
     "q-hair-transplant-turkey-cost-without-travel-en.html",
     "q-hair-transplant-usa-vs-turkey-en.html",
+    "q-how-long-do-turkey-teeth-last-en.html",
     "q-how-much-are-veneers-in-turkey-en.html",
     "q-how-much-is-lasik-in-turkey-en.html",
     "q-is-prp-necessary-after-hair-transplant-en.html",
@@ -1281,9 +1295,11 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-full-mouth-veneers-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-without-travel-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-tijuana-vs-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-cost-without-travel-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-usa-vs-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-long-do-turkey-teeth-last-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-are-veneers-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-is-lasik-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-prp-necessary-after-hair-transplant-en.html",
@@ -1653,6 +1669,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-usa-vs-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-q2dd5ddeb": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "q2dd5ddeb",
+   "files": [
+    "q-hair-transplant-tijuana-vs-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-tijuana-vs-turkey-en.html"
    ],
    "label": ""
   },
