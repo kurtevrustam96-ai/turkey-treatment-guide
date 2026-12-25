@@ -626,6 +626,18 @@
    ],
    "label": ""
   },
+  "TC-dent-en-q1f645b38": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "q1f645b38",
+   "files": [
+    "q-dental-implant-aftercare-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-dental-implant-aftercare-turkey-en.html"
+   ],
+   "label": ""
+  },
   "TC-dent-en-q94045eb7": {
    "svc": "dent",
    "lang": "en",
@@ -1238,6 +1250,7 @@
     "q-breast-removal-surgery-turkey-en.html",
     "q-breast-surgery-in-turkey-planning-en.html",
     "q-breast-surgery-turkey-vs-combined-procedures-en.html",
+    "q-dental-implant-aftercare-turkey-en.html",
     "q-dental-implants-turkey-before-and-after-en.html",
     "q-facelift-cost-in-turkey-comparison-en.html",
     "q-facelift-cost-in-turkey-en.html",
@@ -1247,6 +1260,7 @@
     "q-fly-after-hair-transplant-en.html",
     "q-full-mouth-veneers-turkey-en.html",
     "q-hair-transplant-cost-turkey-without-travel-en.html",
+    "q-hair-transplant-thailand-vs-turkey-en.html",
     "q-hair-transplant-tijuana-vs-turkey-en.html",
     "q-hair-transplant-turkey-before-and-after-en.html",
     "q-hair-transplant-turkey-cost-without-travel-en.html",
@@ -1286,6 +1300,7 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-breast-removal-surgery-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-breast-surgery-in-turkey-planning-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-breast-surgery-turkey-vs-combined-procedures-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-dental-implant-aftercare-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-dental-implants-turkey-before-and-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-comparison-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-facelift-cost-in-turkey-en.html",
@@ -1295,6 +1310,7 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-full-mouth-veneers-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-cost-turkey-without-travel-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-thailand-vs-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-tijuana-vs-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-before-and-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-turkey-cost-without-travel-en.html",
@@ -1777,6 +1793,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-fly-after-hair-transplant-en.html"
+   ],
+   "label": ""
+  },
+  "TC-hair-en-qfdf0d8aa": {
+   "svc": "hair",
+   "lang": "en",
+   "page": "qfdf0d8aa",
+   "files": [
+    "q-hair-transplant-thailand-vs-turkey-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-hair-transplant-thailand-vs-turkey-en.html"
    ],
    "label": ""
   },
