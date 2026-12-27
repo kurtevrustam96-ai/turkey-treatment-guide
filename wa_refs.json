@@ -242,18 +242,6 @@
    ],
    "label": ""
   },
-  "TC-aest-en-qd0fe2cc0": {
-   "svc": "aest",
-   "lang": "en",
-   "page": "qd0fe2cc0",
-   "files": [
-    "q-turkey-breast-surgery-question-explained-en.html"
-   ],
-   "urls": [
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-breast-surgery-question-explained-en.html"
-   ],
-   "label": ""
-  },
   "TC-aest-en-qd792d97e": {
    "svc": "aest",
    "lang": "en",
@@ -674,6 +662,18 @@
    ],
    "label": ""
   },
+  "TC-dent-en-qaf7da3ff": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "qaf7da3ff",
+   "files": [
+    "q-what-are-turkey-teeth-made-of-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-what-are-turkey-teeth-made-of-en.html"
+   ],
+   "label": ""
+  },
   "TC-dent-en-qb9aa731a": {
    "svc": "dent",
    "lang": "en",
@@ -983,6 +983,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-how-much-is-lasik-in-turkey-en.html"
+   ],
+   "label": ""
+  },
+  "TC-eye-en-q6a740150": {
+   "svc": "eye",
+   "lang": "en",
+   "page": "q6a740150",
+   "files": [
+    "q-lasik-cost-turkey-per-eye-or-both-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-turkey-per-eye-or-both-en.html"
    ],
    "label": ""
   },
@@ -1296,14 +1308,15 @@
     "q-is-prp-necessary-after-hair-transplant-en.html",
     "q-lasik-cost-in-turkey-en.html",
     "q-lasik-cost-per-eye-turkey-en.html",
+    "q-lasik-cost-turkey-per-eye-or-both-en.html",
     "q-male-hair-transplant-turkey-before-after-en.html",
     "q-prepare-for-breast-surgery-in-turkey-en.html",
     "q-right-age-for-hair-transplant-en.html",
     "q-turkey-bird-vs-turkey-country-en.html",
-    "q-turkey-breast-surgery-question-explained-en.html",
     "q-turkey-breast-vs-chicken-breast-surgery-en.html",
     "q-turkey-teeth-treatment-info-en.html",
     "q-veneers-cost-turkey-vs-mexico-en.html",
+    "q-what-are-turkey-teeth-made-of-en.html",
     "q-why-do-turkeys-have-a-beard-en.html",
     "q-why-turkey-is-popular-for-hair-transplant-en.html",
     "answers-en.html"
@@ -1348,14 +1361,15 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-is-prp-necessary-after-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-per-eye-turkey-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-lasik-cost-turkey-per-eye-or-both-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-male-hair-transplant-turkey-before-after-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-prepare-for-breast-surgery-in-turkey-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-right-age-for-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-bird-vs-turkey-country-en.html",
-    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-breast-surgery-question-explained-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-breast-vs-chicken-breast-surgery-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-teeth-treatment-info-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-veneers-cost-turkey-vs-mexico-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-what-are-turkey-teeth-made-of-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-do-turkeys-have-a-beard-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-turkey-is-popular-for-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/answers-en.html"
