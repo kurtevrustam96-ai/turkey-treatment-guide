@@ -626,6 +626,18 @@
    ],
    "label": ""
   },
+  "TC-dent-en-q257f6a76": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "q257f6a76",
+   "files": [
+    "q-turkey-teeth-risks-what-to-check-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-teeth-risks-what-to-check-en.html"
+   ],
+   "label": ""
+  },
   "TC-dent-en-q78898ba5": {
    "svc": "dent",
    "lang": "en",
@@ -635,6 +647,18 @@
    ],
    "urls": [
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-can-you-get-turkey-teeth-in-the-uk-en.html"
+   ],
+   "label": ""
+  },
+  "TC-dent-en-q8712a40a": {
+   "svc": "dent",
+   "lang": "en",
+   "page": "q8712a40a",
+   "files": [
+    "q-why-is-it-called-turkey-crown-en.html"
+   ],
+   "urls": [
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-is-it-called-turkey-crown-en.html"
    ],
    "label": ""
   },
@@ -1314,10 +1338,12 @@
     "q-right-age-for-hair-transplant-en.html",
     "q-turkey-bird-vs-turkey-country-en.html",
     "q-turkey-breast-vs-chicken-breast-surgery-en.html",
+    "q-turkey-teeth-risks-what-to-check-en.html",
     "q-turkey-teeth-treatment-info-en.html",
     "q-veneers-cost-turkey-vs-mexico-en.html",
     "q-what-are-turkey-teeth-made-of-en.html",
     "q-why-do-turkeys-have-a-beard-en.html",
+    "q-why-is-it-called-turkey-crown-en.html",
     "q-why-turkey-is-popular-for-hair-transplant-en.html",
     "answers-en.html"
    ],
@@ -1367,10 +1393,12 @@
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-right-age-for-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-bird-vs-turkey-country-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-breast-vs-chicken-breast-surgery-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-teeth-risks-what-to-check-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-turkey-teeth-treatment-info-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-veneers-cost-turkey-vs-mexico-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-what-are-turkey-teeth-made-of-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-do-turkeys-have-a-beard-en.html",
+    "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-is-it-called-turkey-crown-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/q-why-turkey-is-popular-for-hair-transplant-en.html",
     "https://kurtevrustam96-ai.github.io/turkey-treatment-guide/answers-en.html"
    ],
